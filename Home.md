@@ -1,11 +1,17 @@
 ### https://github.com/Microsoft/vscode
 * https://marketplace.visualstudio.com/VSCode
 
-## Plugins
-### Quiz
-* https://github.com/vadimonus/moodle-quizaccess_ipaddresslist
-* https://github.com/vadimonus/moodle-quizaccess_onesession
+# Plugins
 
 ### Аналитика
-* https://github.com/intelliboard/intelliboard (https://moodle.org/plugins/local_intelliboard)
+* [Intelliboard](https://github.com/intelliboard/intelliboard) [(Moodle)](https://moodle.org/plugins/local_intelliboard)
 
+### Утилиты
+* [Moosh (Moodle)](https://moodle.org/plugins/view.php?id=522)
+
+## Vadim Dvorovenko
+* [Report extended log](https://github.com/vadimonus/moodle-report_extendedlog) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
+* [Subcourse](https://github.com/vadimonus/moodle-mod_subcourse) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
+### Quiz
+* [IP address list access](https://github.com/vadimonus/moodle-quizaccess_ipaddresslist)
+* [One Session access](https://github.com/vadimonus/moodle-quizaccess_onesession)
