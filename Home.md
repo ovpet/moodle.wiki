@@ -7,5 +7,5 @@
 * https://github.com/vadimonus/moodle-quizaccess_onesession
 
 ### Аналитика
-* https://github.com/intelliboard/intelliboard
+* https://github.com/intelliboard/intelliboard (https://moodle.org/plugins/local_intelliboard)
 
