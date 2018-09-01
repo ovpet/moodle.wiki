@@ -11,7 +11,7 @@
 
 ## Vadim Dvorovenko
 * [Report extended log](https://github.com/vadimonus/moodle-report_extendedlog) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
-* [Subcourse](https://github.com/vadimonus/moodle-mod_subcourse) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
+* [Subcourse (forked)](https://github.com/vadimonus/moodle-mod_subcourse) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
 ### Quiz
 * [IP address list access](https://github.com/vadimonus/moodle-quizaccess_ipaddresslist)
 * [One Session access](https://github.com/vadimonus/moodle-quizaccess_onesession)
