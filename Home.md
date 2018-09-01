@@ -11,7 +11,7 @@
 * [Mootyper](https://moodle.org/plugins/mod_mootyper)
 
 ### Фильтры
-* [FilterCodes](https://moodle.org/plugins/filter_filtercodes)
+* [FilterCodes](https://moodle.org/plugins/filter_filtercodes) [doc](https://github.com/michael-milette/moodle-filter_filtercodes/blob/dev050/README.md)
 
 ## Вадим Дворовенко
 * [Question bank improvements](https://moodle.org/plugins/browse.php?list=set&id=78)
