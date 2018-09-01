@@ -8,6 +8,7 @@
 
 ### Утилиты
 * [Moosh (Moodle)](https://moodle.org/plugins/view.php?id=522)
+* [Mootyper](https://moodle.org/plugins/mod_mootyper)
 
 ## Вадим Дворовенко
 * [Question bank improvements](https://moodle.org/plugins/browse.php?list=set&id=78)
