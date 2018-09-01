@@ -10,6 +10,9 @@
 * [Moosh (Moodle)](https://moodle.org/plugins/view.php?id=522)
 * [Mootyper](https://moodle.org/plugins/mod_mootyper)
 
+### Фильтры
+* [FilterCodes](https://moodle.org/plugins/filter_filtercodes)
+
 ## Вадим Дворовенко
 * [Question bank improvements](https://moodle.org/plugins/browse.php?list=set&id=78)
 * [Report extended log](https://github.com/vadimonus/moodle-report_extendedlog) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
