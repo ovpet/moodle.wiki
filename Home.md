@@ -10,7 +10,7 @@
 * [Moosh (Moodle)](https://moodle.org/plugins/view.php?id=522)
 
 ## Вадим Дворовенко
-*[Question bank improvements](https://moodle.org/plugins/browse.php?list=set&id=78)
+* [Question bank improvements](https://moodle.org/plugins/browse.php?list=set&id=78)
 * [Report extended log](https://github.com/vadimonus/moodle-report_extendedlog) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
 * [Subcourse (forked)](https://github.com/vadimonus/moodle-mod_subcourse) [(Moodle)](https://moodle.org/plugins/view.php?plugin=report_extendedlog)
 ### Quiz
