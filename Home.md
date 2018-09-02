@@ -3,6 +3,7 @@
 
 # Plugins
 * [Для версии 3.1.13+](https://moodle.org/plugins/?q=moodle-version:3.1)
+* [Статические страницы](https://github.com/moodleuulm/moodle-local_staticpage) [(Moodle)](https://moodle.org/plugins/view.php?id=336)
 ### Аналитика
 * [Intelliboard](https://github.com/intelliboard/intelliboard) [(Moodle)](https://moodle.org/plugins/local_intelliboard)
 
