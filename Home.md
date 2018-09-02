@@ -2,7 +2,7 @@
 * https://marketplace.visualstudio.com/VSCode
 
 # Plugins
-
+* [Для версии 3.1.13+](https://moodle.org/plugins/?q=moodle-version:3.1)
 ### Аналитика
 * [Intelliboard](https://github.com/intelliboard/intelliboard) [(Moodle)](https://moodle.org/plugins/local_intelliboard)
 
