@@ -6,7 +6,7 @@
 * [WikiPedia](https://ru.wikipedia.org/wiki/WackoWiki) [wikireality.ru](http://wikireality.ru/wiki/WackoWiki)
 * [WackoWiki](https://wackowiki.org/) [wackowiki-stable](https://bitbucket.org/wackowiki/wackowiki-stable/downloads/?tab=tags)
 * [Doc](https://wackowiki.org/doc/Doc/Russian)
-* [Лаборатория Январева](http://qs.janvarev.ru/HomePage)
+* [Лаборатория Январева](http://qs.janvarev.ru/HomePage) [Илья Маркелов](http://vqs.markelov.biz/)
 * [Январев В.И.](http://janvarev.ru/ObAvtore) [Vladislav Janvarev](http://janvarev.com/Main) [GitHub](https://github.com/janvarev)
 * [github search WackoWiki](https://github.com/search?q=WackoWiki) [yawiki](https://github.com/elricbk/vim-yawiki)
 
