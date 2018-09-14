@@ -12,7 +12,7 @@
 ## YaWiki
 * [codeforces](http://codeforces.com/help)
 * [викимапия](http://wikimapia.org/#lang=ru&lat=55.706794&lon=37.575436&z=18&m=w)
-* [Шахматный тренинг-марафон](http://chesskingdom.ru/)
+* [Шахматное Королевство](http://chesskingdom.ru/)
 
 ## Python-wiki
 * [MoinMoin Wiki](https://github.com/moinwiki/moin-1.9) [(Веб-сайт)](http://moinmo.in/)
