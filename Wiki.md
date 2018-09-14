@@ -10,8 +10,8 @@
 * [github search WackoWiki](https://github.com/search?q=WackoWiki) [yawiki](https://github.com/elricbk/vim-yawiki)
 
 ## YaWiki
-* [codeforces](http://codeforces.com/help)
-* [викимапия](http://wikimapia.org/#lang=ru&lat=55.706794&lon=37.575436&z=18&m=w)
+* [CodeForces](http://codeforces.com/help)
+* [ВикиМапия](http://wikimapia.org/#lang=ru&lat=55.706794&lon=37.575436&z=18&m=w)
 * [Шахматное Королевство](http://chesskingdom.ru/)
 
 ## Python-wiki
