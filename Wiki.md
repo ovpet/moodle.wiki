@@ -3,7 +3,8 @@
 * [PmWiki](https://pmwiki.org/) [(русскоязычный сайт)](https://www.pmwiki.ru/)
 
 ## WackoWiki
-* [WackoWiki](https://wackowiki.org/) [WikiPedia](https://ru.wikipedia.org/wiki/WackoWiki) [wikireality.ru](http://wikireality.ru/wiki/WackoWiki)
+* [WikiPedia](https://ru.wikipedia.org/wiki/WackoWiki) [wikireality.ru](http://wikireality.ru/wiki/WackoWiki)
+* [WackoWiki](https://wackowiki.org/) [wackowiki-stable](https://bitbucket.org/wackowiki/wackowiki-stable/downloads/?tab=tags)
 * [Doc](https://wackowiki.org/doc/Doc/Russian)
 * [Лаборатория Январева](http://qs.janvarev.ru/HomePage)
 * [Январев В.И.](http://janvarev.ru/ObAvtore) [Vladislav Janvarev](http://janvarev.com/Main) [GitHub](https://github.com/janvarev)
