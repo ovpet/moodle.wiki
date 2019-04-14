@@ -1,5 +1,3 @@
-## GitHub
-* [Повышаем продуктивность на GitHub](https://habr.com/ru/company/skillbox/blog/437348/)
 ## PHP-wiki
 * [DokuWiki](https://github.com/splitbrain/dokuwiki) [(Веб-сайт)](https://www.dokuwiki.org/dokuwiki)
 * [PmWiki](https://pmwiki.org/) [(русскоязычный сайт)](https://www.pmwiki.ru/)
