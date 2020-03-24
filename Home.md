@@ -34,3 +34,8 @@
 ## David Mudrák
 * [Repositories](https://github.com/mudrd8mz?tab=repositories)
 * [Simple demo illustrating Vue.js integration with Moodle](https://github.com/mudrd8mz/moodle-tool_vuejsdemo)
+
+## Hist
+* [Moodle ver 1.3](https://download.moodle.org/stable13/)
+* [Moodle ver 1.5](https://download.moodle.org/stable15/)
+* [Moodle ver 1.6](https://download.moodle.org/stable16/)
