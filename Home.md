@@ -30,3 +30,7 @@
 ### Quiz
 * [IP address list access](https://github.com/vadimonus/moodle-quizaccess_ipaddresslist)
 * [One Session access](https://github.com/vadimonus/moodle-quizaccess_onesession)
+
+## David Mudrák
+* [Reppositories](https://github.com/mudrd8mz?tab=repositories)
+* [Simple demo illustrating Vue.js integration with Moodle](https://github.com/mudrd8mz/moodle-tool_vuejsdemo)
