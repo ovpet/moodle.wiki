@@ -19,6 +19,7 @@
 * [Moodle Adminer](https://github.com/grabs/moodle-local_adminer) [(Moodle)](https://moodle.org/plugins/local_adminer)
 * [Adminer](https://github.com/vrana/adminer/) [Wiki](https://github.com/vrana/adminer/wiki/Technical-Wiki) [(Site)](https://www.adminer.org/)
 * [Easy Java(script) Simulations (EJS](https://github.com/UNEDLabs/moodle-mod_ejsapp) [(Moodle)](https://moodle.org/plugins/mod_ejsapp) [(Site)](http://www.um.es/fem/EjsWiki/Main/UsingEJSWithMoodle)
+* [Потерянные файлы](https://github.com/elearningstudio/moodle-report_filetrash/) [(Moodle)](https://moodle.org/plugins/report_filetrash)
 
 ### Фильтры
 * [FilterCodes](https://moodle.org/plugins/filter_filtercodes) [(doc)](https://github.com/michael-milette/moodle-filter_filtercodes/blob/dev050/README.md)
