@@ -10,6 +10,11 @@
 # Plugins
 * [Для версии 3.1](https://moodle.org/plugins/?q=moodle-version:3.1)
 * [Статические страницы](https://github.com/moodleuulm/moodle-local_staticpage) [(Moodle)](https://moodle.org/plugins/view.php?id=336)
+## Jitsi
+* [mod_jitsi](https://moodle.org/plugins/mod_jitsi)
+* [(Github)](https://github.com/jitsi)
+* [Jitsi Meet Ansible Playbook](https://github.com/udima-university/ansible-jitsi-meet)
+* [jitsi.org](https://jitsi.org/)
 ### Аналитика
 * [Analytics graphs](https://github.com/marceloschmitt/moodle-block_analytics_graphs/wiki) [(Moodle)](https://moodle.org/plugins/block_analytics_graphs)
 
