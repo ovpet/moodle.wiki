@@ -18,6 +18,14 @@
 * [jitsi.org](https://jitsi.org/)
 * [Jitsi Meet Instances](https://github.com/jitsi/jitsi-meet/wiki/Jitsi-Meet-Instances)
 
+## Congrea
+* [mod_congrea](https://moodle.org/plugins/mod_congrea)
+* [(Github)](https://github.com/congrea/virtualclass) 
+
+## OpenMeetings
+* [mod_openmeetings](https://moodle.org/plugins/mod_openmeetings)
+* [(Github)](https://github.com/openmeetings/openmeetings-moodle-plugin)
+
 ### Аналитика
 * [Analytics graphs](https://github.com/marceloschmitt/moodle-block_analytics_graphs/wiki) [(Moodle)](https://moodle.org/plugins/block_analytics_graphs)
 
