@@ -11,7 +11,7 @@
 * [Для версии 3.1](https://moodle.org/plugins/?q=moodle-version:3.1)
 * [Статические страницы](https://github.com/moodleuulm/moodle-local_staticpage) [(Moodle)](https://moodle.org/plugins/view.php?id=336)
 * [STACK](https://github.com/maths/moodle-qtype_stack) [(Moodle)](https://moodle.org/plugins/qtype_stack)
-* [JSXGraph](https://jsxgraph.org/wp/index.html) [moodle-filter_jsxgraph](https://github.com/jsxgraph/moodle-filter_jsxgraph) [(Moodle)](https://moodle.org/plugins/filter_jsxgraph) [github](https://github.com/jsxgraph/jsxgraph)
+* [JSXGraph](https://jsxgraph.org/wp/index.html) [moodle-filter_jsxgraph](https://github.com/jsxgraph/moodle-filter_jsxgraph) [(Moodle)](https://moodle.org/plugins/filter_jsxgraph) [github](https://github.com/jsxgraph/jsxgraph) [(Wiki)](https://jsxgraph.org/wiki/index.php/Main_Page)
 
 ## Jitsi
 * [mod_jitsi](https://moodle.org/plugins/mod_jitsi)
