@@ -1,2 +1,2 @@
 ## Книга Ника Моргана «JavaScript для детей»
-* [Решения упражнений из книги Ника Моргана «JavaScript для детей»](https://gist.github.com/a1ip/e4db82cd10b9558e1048e11bca8d4d32) | [Скачать файлы на компьютер](https://github.com/js4k/JavaScriptForKidsSolutionsRU)
+* [Решения упражнений из книги Ника Моргана «JavaScript для детей»](https://gist.github.com/a1ip/e4db82cd10b9558e1048e11bca8d4d32) | [Скачать файлы на компьютер](https://github.com/js4k/JavaScriptForKidsSolutionsRU) | [Библиотека](https://rigovanov.ru/peaceful-street-protests/)
